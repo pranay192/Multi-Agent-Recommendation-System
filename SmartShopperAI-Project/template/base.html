@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SmartShopper AI</title>
+  <script src="https://unpkg.com/htmx.org@1.9.12"></script>
+  <script src="https://unpkg.com/hyperscript.org@0.9.12"></script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root { color-scheme: dark; }
+    body { background: #0b0b0b; color: #eaeaea; }
+    .card { background: #151515; border: 1px solid #222; border-radius: 10px; }
+    a { color: #eaeaea; }
+  </style>
+</head>
+<body class="min-h-screen">
+  <header class="max-w-4xl mx-auto px-4 py-6 flex items-center justify-between">
+    <a href="/" class="text-xl font-semibold">SmartShopper AI</a>
+    <nav class="space-x-6 text-sm text-zinc-300">
+      <a href="/recommend" class="hover:text-white">Recommend</a>
+      <a href="/customer/C1000" class="hover:text-white">Customer</a>
+    </nav>
+  </header>
+  <main class="max-w-4xl mx-auto px-4 pb-16">
+    {% block content %}{% endblock %}
+  </main>
+  <footer class="max-w-4xl mx-auto px-4 py-8 text-xs text-zinc-500">
+    © SmartShopper AI
+  </footer>
+</body>
+</html>

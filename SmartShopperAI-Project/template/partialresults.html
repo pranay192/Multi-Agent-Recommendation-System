@@ -1,0 +1,13 @@
+
+{% if results and results|length > 0 %}
+  <div class="space-y-3">
+    {% for r in results %}
+      <div class="card p-3">
+        <div class="font-medium">{{ r[5] }} → {{ r[10] }}</div>
+        <div class="text-sm text-zinc-400">₹{{ r[11] }} • Brand: {{ r[8] }} • Rating: {{ r[12] }}</div>
+      </div>
+    {% endfor %}
+  </div>
+{% else %}
+  <div class="text-zinc-400">No results.</div>
+{% endif %}

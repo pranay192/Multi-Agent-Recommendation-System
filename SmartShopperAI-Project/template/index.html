@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block content %}
+  <section class="space-y-6">
+    <h1 class="text-2xl font-semibold">Personalized recommendations, locally powered by TinyLlama</h1>
+    <form class="card p-4 grid grid-cols-1 sm:grid-cols-[1fr_auto] gap-3"
+          hx-post="/search" hx-target="#search-results" hx-swap="innerHTML">
+      <input name="q" placeholder="Search category/brand (e.g., Fashion, Smartphone)" class="px-3 py-2 rounded bg-zinc-900 border border-zinc-800">
+      <button class="px-4 py-2 rounded bg-white text-black">Search</button>
+    </form>
+    <div id="search-results" class="space-y-3"></div>
+  </section>
+{% endblock %}

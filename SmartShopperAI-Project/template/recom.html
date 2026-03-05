@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block content %}
+  <h2 class="text-xl font-semibold mb-4">Get Recommendations</h2>
+  <form class="card p-4 grid grid-cols-1 sm:grid-cols-[1fr_auto] gap-3"
+        hx-post="/recommend/run" hx-target="#recs" hx-swap="innerHTML">
+    <input name="customer_id" placeholder="Customer ID (e.g., C1000)" class="px-3 py-2 rounded bg-zinc-900 border border-zinc-800">
+    <button class="px-4 py-2 rounded bg-white text-black">Recommend</button>
+  </form>
+  <div id="recs" class="mt-4"></div>
+{% endblock %}
